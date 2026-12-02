@@ -1,6 +1,6 @@
 # 🎮 Ananthan
 [`Connect @Telegram`](https://t.me/ananthanir)
-- **🏛️ Guild**: Senior Research Scientist & Head of Distributed Labs, [KBA](https://kba.ai) (@ DUK)
+- **🏛️ Guild**: Senior Research Scientist & Head of Distributed Labs, [KBA](https://kba.ai) (@ [DUK](https://duk.ac.in/))
 - **⏳ Playtime**: 9+ years in blockchain R&D, at KBA since 2017
 - **🎓 Education**: M.Phil in Computer Science, CUSAT
 - **👀 Domain**: Ethereum · DeFi · Zero-Knowledge Proofs · Distributed Systems
